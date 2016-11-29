@@ -8,10 +8,16 @@
 
 * State of the LOD Cloud 2014
 [http://linkeddatacatalog.dws.informatik.uni-mannheim.de/state/](http://linkeddatacatalog.dws.informatik.uni-mannheim.de/state/)
-______   
 
-## Querrying with SPARQL
+___
+  
+
+## Querrying with SPARQL   
+
 * via SPARQL Endpoint
+     * dbpedia : http://dbpedia.org/sparql   
+     *   
+
 * [https://www.w3.org/TR/rdf-sparql-query/](https://www.w3.org/TR/rdf-sparql-query/)
  
     * FILTER REGEX -> [https://regexone.com/](https://regexone.com/)
@@ -47,11 +53,17 @@ ______
 
 *
 *
-*
-_____
-## Data-Viz
-______ 
 
+___
+
+## Data-Viz   
+
+* Google Geo Chart 
+* change csv format via sed, awk
+* RStudio
+* ...
+___
+ 
 # To Know
 
 
