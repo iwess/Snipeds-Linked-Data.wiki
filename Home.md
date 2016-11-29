@@ -1,6 +1,12 @@
 # Linked Data Link Introduction Collection: Learned - Resources - Things to know
 
-## State of the LOD Cloud 2014
+## STATS LOD Datasets
+* [http://stats.lod2.eu/](http://stats.lod2.eu/)   
+* [http://lod-cloud.net/](http://lod-cloud.net/)
+
+![LOD Cloud](http://lod-cloud.net/)
+
+* State of the LOD Cloud 2014
 [http://linkeddatacatalog.dws.informatik.uni-mannheim.de/state/](http://linkeddatacatalog.dws.informatik.uni-mannheim.de/state/)
 ______
 ## Querrying with SPARQL
@@ -10,13 +16,19 @@ ______
     * FILTER REGEX -> [https://regexone.com/](https://regexone.com/)
     * SERVICE -> querry over several SPARQL Endpoint, RDF Datasets
     * OPTION
-    * GRAPH -> if named -> explicit adressable - FROM NAMED GRAPH
-         ask SPARQL Endpoint which is available:     
-'SELECT DISTINCT ?g
-WHERE {
-GRAPH ?g { ?s ?p ?o . }
-    }'
-  
+    * BOUND
+    * GRAPH -> if named -> explicit adressable - FROM NAMED GRAPH   
+
+         ask SPARQL Endpoint which is available:   
+
+        SELECT DISTINCT ?g   
+    WHERE {   
+   GRAPH ?g { ?s ?p ?o . }   
+          }   
+
+    * ASK
+    * DISCRIBE
+    * CONSTRUCT
 
 
 
