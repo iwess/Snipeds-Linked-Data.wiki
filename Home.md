@@ -1,5 +1,6 @@
 # Linked Data Link Introduction Collection: Learned - Resources - Things to know
 
+## RDF
 
 * RDF Schema 1.1: [https://www.w3.org/TR/rdf-schema/#ch_seq](https://www.w3.org/TR/rdf-schema/#ch_seq)
 * RDF 1.1 Concepts and Abstract Syntax: [https://www.w3.org/TR/2013/WD-rdf11-concepts-20130115/#xsd-datatypes](https://www.w3.org/TR/2013/WD-rdf11-concepts-20130115/#xsd-datatypes)
@@ -17,12 +18,21 @@ ___
 
 ___
 
-* SPARQL Querry Editor : 
+* SPARQL Querry Editor - Snipeds: 
 
-Querry - [Count Scientists in dbpedia - list birthplace by countries](http://dbpedia.org/sparql?default-graph-uri=http%3A%2F%2Fdbpedia.org&qtxt=SELECT+DISTINCT+xsd%3Astring%28%3Fcountry_name%29+COUNT%28%3Fauthor%29+as+%3Fcount++WHERE+%7B%0D%0A%3Fauthor+rdf%3Atype+dbo%3AWriter+%3B%0D%0A+++++++++++dbo%3AbirthPlace+%3Fbirthplace+.%0D%0A%3Fbirthplace+dbo%3Acountry+%3Fcountry+.%0D%0A%3Fcountry+rdfs%3Alabel+%3Fcountry_name+FILTER+%28lang%28%3Fcountry_name%29%3D%22en%22%29+.%0D%0A%7D+GROUP+BY+%3Fcountry_name%0D%0AORDER+BY+DESC%28%3Fcount%29%0D%0A&format=text%2Fhtml&CXML_redir_for_subjs=121&CXML_redir_for_hrefs=&timeout=30000&debug=on )
+Querry - [Count Scientists in dbpedia - list birthplace by countries eng](http://dbpedia.org/sparql?default-graph-uri=http%3A%2F%2Fdbpedia.org&qtxt=SELECT+DISTINCT+xsd%3Astring%28%3Fcountry_name%29+COUNT%28%3Fauthor%29+as+%3Fcount++WHERE+%7B%0D%0A%3Fauthor+rdf%3Atype+dbo%3AWriter+%3B%0D%0A+++++++++++dbo%3AbirthPlace+%3Fbirthplace+.%0D%0A%3Fbirthplace+dbo%3Acountry+%3Fcountry+.%0D%0A%3Fcountry+rdfs%3Alabel+%3Fcountry_name+FILTER+%28lang%28%3Fcountry_name%29%3D%22en%22%29+.%0D%0A%7D+GROUP+BY+%3Fcountry_name%0D%0AORDER+BY+DESC%28%3Fcount%29%0D%0A&format=text%2Fhtml&CXML_redir_for_subjs=121&CXML_redir_for_hrefs=&timeout=30000&debug=on )
 
 ## Tools:
 [https://search.google.com/structured-data/testing-tool](https://search.google.com/structured-data/testing-tool)
+
+___
+
+## OWL
+* OWL - semantic fragment of First Order Logic (FOL)
+* based on SROIQ(D)
+* OWL namespace: @prefix owl: <http://www.w3.org/2002/07/owl#>
+
+
 
 ___
 ## More:
