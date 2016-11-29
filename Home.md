@@ -37,8 +37,18 @@ ______
 
 Querry - [Count Scientists in dbpedia - list birthplace by countries eng](http://dbpedia.org/sparql?default-graph-uri=http%3A%2F%2Fdbpedia.org&qtxt=SELECT+DISTINCT+xsd%3Astring%28%3Fcountry_name%29+COUNT%28%3Fauthor%29+as+%3Fcount++WHERE+%7B%0D%0A%3Fauthor+rdf%3Atype+dbo%3AWriter+%3B%0D%0A+++++++++++dbo%3AbirthPlace+%3Fbirthplace+.%0D%0A%3Fbirthplace+dbo%3Acountry+%3Fcountry+.%0D%0A%3Fcountry+rdfs%3Alabel+%3Fcountry_name+FILTER+%28lang%28%3Fcountry_name%29%3D%22en%22%29+.%0D%0A%7D+GROUP+BY+%3Fcountry_name%0D%0AORDER+BY+DESC%28%3Fcount%29%0D%0A&format=text%2Fhtml&CXML_redir_for_subjs=121&CXML_redir_for_hrefs=&timeout=30000&debug=on )
 ______
+## LOD Programming
 
+* [flib.github.io/sparqlwrapper/](flib.github.io/sparqlwrapper/) - SPARQL Wrapper Python   
 
+* [http://www.dotnetrdf.org/](http://www.dotnetrdf.org/) - DOTNET RDF C# - Open Source .NET Library for RDF   
+
+* [https://github.com/semsol/arc2/wiki](https://github.com/semsol/arc2/wiki) - Easy RDF and SPARQL for LAMP systems (PHP)   
+
+*
+*
+*
+_____
 ## Data-Viz
 ______ 
 
@@ -79,11 +89,10 @@ ___
 
 * [http://www.w3.org/wiki/Ontology_editors](http://www.w3.org/wiki/Ontology_editors)
 * [http://protege.stanford.edu/](http://protege.stanford.edu/)
+* [http://protege.stanford.edu/publications/ontology_development/ontology101.pdf](http://protege.stanford.edu/publications/ontology_development/ontology101.pdf)    
 
-LIT:    
-[http://protege.stanford.edu/publications/ontology_development/ontology101.pdf](http://protege.stanford.edu/publications/ontology_development/ontology101.pdf)    
-
-Publication:   
+Data Publication:   
+* Best Practices for Publishing Linked Data : https://www.w3.org/TR/ld-bp/
 * Tripple Stores
    * Fuseki: [http://jena.apache.org/documentation/fuseki2/index.html](http://jena.apache.org/documentation/fuseki2/index.html)
    * [https://virtuoso.openlinksw.com/](https://virtuoso.openlinksw.com/)
