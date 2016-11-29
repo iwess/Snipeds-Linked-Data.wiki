@@ -4,6 +4,8 @@
 * RDF Schema 1.1: [https://www.w3.org/TR/rdf-schema/#ch_seq](https://www.w3.org/TR/rdf-schema/#ch_seq)
 * RDF 1.1 Concepts and Abstract Syntax: [https://www.w3.org/TR/2013/WD-rdf11-concepts-20130115/#xsd-datatypes](https://www.w3.org/TR/2013/WD-rdf11-concepts-20130115/#xsd-datatypes)
 
+___
+
 * [http://schema.org/Place](http://schema.org/Place)
 
 * [http://wiki.dbpedia.org/](http://wiki.dbpedia.org/)
@@ -12,6 +14,7 @@
 * Linked Open Vocabularies: [http://lov.okfn.org/dataset/lov/](http://lov.okfn.org/dataset/lov/)
 ** foaf : [http://www.foaf-project.org/](http://www.foaf-project.org/)
 
+___
 
 * SPARQL Querry Editor : 
 
