@@ -80,10 +80,23 @@ ___
 * [http://www.w3.org/wiki/Ontology_editors](http://www.w3.org/wiki/Ontology_editors)
 * [http://protege.stanford.edu/](http://protege.stanford.edu/)
 
-LIT: [http://protege.stanford.edu/publications/ontology_development/ontology101.pdf](http://protege.stanford.edu/publications/ontology_development/ontology101.pdf)
+LIT:    
+[http://protege.stanford.edu/publications/ontology_development/ontology101.pdf](http://protege.stanford.edu/publications/ontology_development/ontology101.pdf)    
 
-___
+Publication:   
+* Tripple Stores
+   * Fuseki: [http://jena.apache.org/documentation/fuseki2/index.html](http://jena.apache.org/documentation/fuseki2/index.html)
+   * [https://virtuoso.openlinksw.com/](https://virtuoso.openlinksw.com/)
+* [http://d2rq.org/](http://d2rq.org/)   
+
+Interfaces / Linked Data Frontend for SPARQL Endpoints  
+* [http://wifo5-03.informatik.uni-mannheim.de/pubby/](http://wifo5-03.informatik.uni-mannheim.de/pubby/)
+
+
+
+___   
+
 ## More:
-
+* [http://linkeddatabook.com/editions/1.0/](http://linkeddatabook.com/editions/1.0/)
 * Cookbook for Open Government Linked Data: [https://www.w3.org/2011/gld/wiki/Linked_Data_Cookbook](https://www.w3.org/2011/gld/wiki/Linked_Data_Cookbook)
 
