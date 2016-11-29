@@ -13,7 +13,7 @@ ___
 
 * Linked Open Vocabularies: [http://lov.okfn.org/dataset/lov/](http://lov.okfn.org/dataset/lov/)  
 
-         foaf : [http://www.foaf-project.org/](http://www.foaf-project.org/)
+  foaf : [http://www.foaf-project.org/](http://www.foaf-project.org/)
 
 ___
 
