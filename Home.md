@@ -12,10 +12,10 @@ ______
     * OPTION
     * GRAPH -> if named -> explicit adressable - FROM NAMED GRAPH
          ask SPARQL Endpoint which is available:     
-SELECT DISTINCT ?g
+'SELECT DISTINCT ?g
 WHERE {
 GRAPH ?g { ?s ?p ?o . }
-    }
+    }'
   
 
 
