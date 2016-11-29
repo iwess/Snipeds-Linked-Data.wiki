@@ -11,11 +11,10 @@ ______
     * SERVICE -> querry over several SPARQL Endpoint, RDF Datasets
     * OPTION
     * GRAPH -> if named -> explicit adressable - FROM NAMED GRAPH
-         ask SPARQL Endpoint which is available:    
-
-    SELECT DISTINCT ?g
-    WHERE {
-    GRAPH ?g { ?s ?p ?o . }
+         ask SPARQL Endpoint which is available:     
+SELECT DISTINCT ?g
+WHERE {
+GRAPH ?g { ?s ?p ?o . }
     }
   
 
