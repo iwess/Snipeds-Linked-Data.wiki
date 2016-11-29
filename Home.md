@@ -8,7 +8,8 @@
 
 * State of the LOD Cloud 2014
 [http://linkeddatacatalog.dws.informatik.uni-mannheim.de/state/](http://linkeddatacatalog.dws.informatik.uni-mannheim.de/state/)
-______
+______   
+
 ## Querrying with SPARQL
 * via SPARQL Endpoint
 * [https://www.w3.org/TR/rdf-sparql-query/](https://www.w3.org/TR/rdf-sparql-query/)
