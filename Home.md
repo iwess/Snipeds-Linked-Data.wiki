@@ -5,11 +5,12 @@
 ______
 ## Querrying with SPARQL
 * via SPARQL Endpoint
-* USE Filter
-  * FILTER REGEX -> [https://regexone.com/](https://regexone.com/)
-  * SERVICE -> querry over several SPARQL Endpoint, RDF Datasets
-  * OPTION ->
-  *
+* [https://www.w3.org/TR/rdf-sparql-query/](https://www.w3.org/TR/rdf-sparql-query/)
+ 
+    * FILTER REGEX -> [https://regexone.com/](https://regexone.com/)
+    * SERVICE -> querry over several SPARQL Endpoint, RDF Datasets
+    * OPTION
+  
 
 
 
