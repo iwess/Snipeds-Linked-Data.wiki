@@ -23,7 +23,7 @@ Querry - [Count Scientists in dbpedia - list birthplace by countries](http://dbp
 ## Tools:
 [https://search.google.com/structured-data/testing-tool](https://search.google.com/structured-data/testing-tool)
 
-
+___
 ## More:
 
 * Cookbook for Open Government Linked Data: [https://www.w3.org/2011/gld/wiki/Linked_Data_Cookbook](https://www.w3.org/2011/gld/wiki/Linked_Data_Cookbook)
