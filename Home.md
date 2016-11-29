@@ -11,7 +11,8 @@ ___
 * [http://wiki.dbpedia.org/](http://wiki.dbpedia.org/)
 * Ontology: [http://dbpedia.org/ontology/Person](http://dbpedia.org/ontology/Person)
 
-* Linked Open Vocabularies: [http://lov.okfn.org/dataset/lov/](http://lov.okfn.org/dataset/lov/)
+* Linked Open Vocabularies: [http://lov.okfn.org/dataset/lov/](http://lov.okfn.org/dataset/lov/)  
+
 ** foaf : [http://www.foaf-project.org/](http://www.foaf-project.org/)
 
 ___
