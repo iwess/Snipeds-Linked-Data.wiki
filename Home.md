@@ -2,10 +2,12 @@
 
 
 * RDF Schema 1.1: [https://www.w3.org/TR/rdf-schema/#ch_seq](https://www.w3.org/TR/rdf-schema/#ch_seq)
+* RDF 1.1 Concepts and Abstract Syntax: [https://www.w3.org/TR/2013/WD-rdf11-concepts-20130115/#xsd-datatypes](https://www.w3.org/TR/2013/WD-rdf11-concepts-20130115/#xsd-datatypes)
 
 
 * [http://wiki.dbpedia.org/](http://wiki.dbpedia.org/)
 * Ontology: [http://dbpedia.org/ontology/Person](http://dbpedia.org/ontology/Person)
+* [http://schema.org/Place](http://schema.org/Place)
 
 * SPARQL Querry Editor : 
 
